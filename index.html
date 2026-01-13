@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fenerbahçe SK | Tarihçe ve Başarılar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">FB <span>1907</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Ana Sayfa</a></li>
+                    <li><a href="#history">Tarihçe</a></li>
+                    <li><a href="#trophies">Başarılar</a></li>
+                    <li><a href="#team">Hazırlayanlar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="music-player">
+        <p>FB Marşı 🎵</p>
+        <div class="controls">
+            <button id="playBtn">▶️</button>
+            <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="0.5">
+        </div>
+        <audio id="fbMusic" src="music/mars.mp3" loop></audio>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Efsanenin Doğuşu</h1>
+            <p>Sarıya lacivert ekledik, bir tarih yazdık.</p>
+            <a href="#history" class="btn">Tarihimizi Keşfet</a>
+        </div>
+    </section>
+
+    <section id="history" class="container section">
+        <h2 class="section-title">Kulübümüzün Kuruluşu</h2>
+        <div class="history-content">
+            <p>Fenerbahçe Spor Kulübü, 1907 yılının baharında, İstanbul'un Kadıköy semtinde kurulmuştur. Nurizade Ziya Bey, Ayetullah Bey ve Necip Bey'in önderliğinde temelleri atılan kulübümüz, sadece bir spor kulübü değil, aynı zamanda milli mücadelenin ve Türk gençliğinin sarsılmaz kalesidir.Fenerbahçe Spor Kulübü, 1907 yılında İstanbul’un Kadıköy ilçesinde, Türk sporunun öncülerinden olarak kurulmuştur. Kulüp, ismini Kadıköy’deki Fenerbahçe semtinden almıştır. Fenerbahçe’nin kurucuları arasında Ali Sami Yen gibi Türk sporunun önemli isimleri yer alırken, ilk başkanı ise Ayetullah Efendi'dir. Kulüp, başlangıçta sadece futbol ve basketbol branşlarında faaliyet gösterirken, zamanla voleybol, atletizm, yüzme gibi pek çok farklı branşta da önemli başarılar elde etmiştir.
+
+Fenerbahçe, sadece Türkiye’de değil, uluslararası alanda da adından söz ettiren büyük bir kulüp haline gelmiştir. Renkleri sarı ve lacivert olan Fenerbahçe, Türk futbolunun en büyük kulüplerinden biri olarak taraftar kitlesiyle de dikkat çeker. Kulübün en büyük başarılarından biri, Süper Lig şampiyonlukları ve uluslararası arenada gösterdiği performanstır.
+
+Kulüp, sadece sporla değil, sosyal sorumluluk projeleri ve kültürel etkinliklerle de Türkiye’de önemli bir yere sahiptir. Fenerbahçe, Türk sporuna olan katkılarıyla tarih boyunca pek çok genç sporcuyu yetiştirmiş ve Türkiye'nin en prestijli spor kulüplerinden biri olmuştur.</p>
+        </div>
+    </section>
+
+    <section id="trophies" class="trophy-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Başarı Tablomuz</h2>
+            <div class="counter-grid">
+                <div class="counter-card"><h3 class="counter" data-target="28">0</h3><p>Şampiyonluk</p></div>
+                <div class="counter-card"><h3 class="counter" data-target="7">0</h3><p>Türkiye Kupası</p></div>
+                <div class="counter-card"><h3 class="counter" data-target="9">0</h3><p>Süper Kupa</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="container section">
+        <h2 class="section-title">Projeyi Hazırlayanlar</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <h3>Mehmet Arda Karasoy</h3>
+                <p>Öğrenci No: 20241011249</p>
+                <div class="badge">Frontend Developer</div>
+            </div>
+            <div class="team-card">
+                <h3>Osman Tarık Demir</h3>
+                <p>Öğrenci No: 20241011246</p>
+                <div class="badge">JavaScript Developer</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Fenerbahçe Tarihi Proje Ödevi - Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

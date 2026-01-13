@@ -1,0 +1,69 @@
+:root {
+    --primary: #002366;
+    --secondary: #FEDD00;
+    --white: #ffffff;
+    --dark: #1a1a1a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: var(--dark); background: #fdfdfd; scroll-behavior: smooth; }
+
+/* Header & Nav */
+header { background: var(--primary); padding: 15px 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+.container { width: 85%; margin: auto; }
+header .container { display: flex; justify-content: space-between; align-items: center; }
+.logo { color: var(--secondary); font-size: 26px; font-weight: bold; letter-spacing: 1px; }
+.logo span { color: var(--white); }
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 25px; }
+nav ul li a { color: var(--white); text-decoration: none; font-weight: 500; transition: 0.3s; font-size: 15px; }
+nav ul li a:hover { color: var(--secondary); }
+
+/* Hero Section - ARKA PLAN BURADA AYARLANDI */
+.hero { 
+    height: 90vh; 
+    /* Stat resmi internet üzerinden otomatik yüklenir */
+    background: linear-gradient(rgba(0, 35, 102, 0.7), rgba(0, 35, 102, 0.7)), 
+                url('images/arka-plan.jpg') center/cover; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    color: white; 
+    margin-top: 60px;
+}
+.hero h1 { font-size: 4rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+.hero p { font-size: 1.5rem; font-weight: 300; }
+.btn { display: inline-block; padding: 15px 35px; background: var(--secondary); color: var(--primary); text-decoration: none; border-radius: 50px; font-weight: bold; margin-top: 30px; transition: 0.3s; }
+.btn:hover { transform: scale(1.05); background: white; }
+
+/* Sections */
+.section { padding: 100px 0; }
+.section-title { text-align: center; margin-bottom: 50px; font-size: 2.5rem; position: relative; color: var(--primary); }
+.section-title::after { content: ''; width: 80px; height: 5px; background: var(--secondary); position: absolute; bottom: -15px; left: 50%; transform: translateX(-50%); }
+
+/* Counter & Trophies */
+.trophy-section { background: var(--primary); color: white; padding: 80px 0; border-top: 5px solid var(--secondary); }
+.counter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+.counter { font-size: 3.5rem; color: var(--secondary); font-weight: bold; margin-bottom: 10px; }
+
+/* Team Grid */
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 30px; }
+.team-card { background: white; padding: 40px; border-radius: 20px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.08); border-top: 8px solid var(--primary); transition: 0.4s; }
+.team-card:hover { transform: translateY(-15px); box-shadow: 0 15px 40px rgba(0,0,0,0.15); }
+.team-card h3 { margin-bottom: 10px; color: var(--primary); }
+.badge { display: inline-block; padding: 6px 20px; background: #f0f3f8; color: var(--primary); border-radius: 30px; font-size: 0.85rem; margin-top: 15px; font-weight: 700; }
+
+/* Music Player Widget */
+.music-player { position: fixed; bottom: 30px; right: 30px; background: var(--secondary); padding: 15px 25px; border-radius: 50px; z-index: 1000; box-shadow: 0 8px 25px rgba(0,0,0,0.3); display: flex; align-items: center; gap: 15px; }
+.music-player p { font-size: 0.9rem; font-weight: bold; color: var(--primary); }
+#playBtn { border: none; background: var(--primary); color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; }
+
+footer { text-align: center; padding: 30px; background: #111; color: #666; font-size: 0.9rem; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul { display: none; }
+    .hero h1 { font-size: 2.2rem; }
+    .hero p { font-size: 1.1rem; }
+}
